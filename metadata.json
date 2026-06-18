@@ -1,0 +1,6 @@
+{
+  "name": "Calgon Hotel",
+  "description": "An elegant, responsive hotel website for Calgon Hotel located at New Aatish Market, Jaipur, Rajasthan, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
